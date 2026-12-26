@@ -2,9 +2,19 @@
 
 Android 10 以降向けの日本語キーボードです。アプリ ID は `jp.nagi.keyboard` です。
 
-**[凪キーボード 1.4.4 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.4/Nagi-1.4.4.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
+**[凪キーボード 1.4.5 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.5/Nagi-1.4.5.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
 
-**1.4.3 からは削除せず更新できます。** 「アプリの更新」→「更新を確認」を押し、ダウンロードして Android の「更新」を選んでください。
+**1.4.3 以降をお使いの方は、アプリを削除せず更新できます。** 「アプリの更新」→「更新を確認」を押し、ダウンロードして Android の「更新」を選んでください。
+
+## 英字キーの拡大表示と上スワイプ
+
+「あA」で英字キーボード（QWERTY）に切り替えます。キーを押すと、入力する文字が大きく表示されます。Shift がオンなら大文字で表示されます。
+
+- そのまま離すと、英字が入ります。
+- 上に滑らせて離すと、キーの上部にある数字や記号が入ります。例えば `q` で `1`、`a` で `@`、`z` で `/`、`,` で `!`、`.` で `?` が入ります。長押しでも入力できます。
+- 英字に戻すには、指を離す前に元の高さまで戻します。
+
+拡大表示は「フリック・長押し・削除」→「フリックのガイド」で切り替えられます。パスワード欄では表示されません。
 
 ## テキストファイルで単語登録
 
