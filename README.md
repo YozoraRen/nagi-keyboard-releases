@@ -2,9 +2,21 @@
 
 Android 10 以降向けの日本語キーボードです。アプリ ID は `jp.nagi.keyboard` です。
 
-**[凪キーボード 1.4.5 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.5/Nagi-1.4.5.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
+**[凪キーボード 1.4.6 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.6/Nagi-1.4.6.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
 
 **1.4.3 以降をお使いの方は、アプリを削除せず更新できます。** 「アプリの更新」→「更新を確認」を押し、ダウンロードして Android の「更新」を選んでください。
+
+## 言葉に合う顔文字
+
+かなキーボードで言葉を入力すると、顔文字が変換候補に出ます。タップすると顔文字や絵文字をまとめて入力できます。
+
+| 読み | 変換候補の例 |
+| --- | --- |
+| おはよう | `(｡･･)ﾉぉはょぅ♪` |
+| ごめん | `🙇‍♂️m(_ _)m`、`m(_ _)m` |
+| おやすみ | `( ˘ω˘ )ｽﾔｧ` |
+
+「ありがとう」「おつかれ」「おめでとう」などでも使えます。通常の変換や絵文字も候補に残ります。自動表示は「予測変換と学習」→「言葉に合う顔文字・絵文字の候補」で切り替えられます。
 
 ## 英字キーの拡大表示と上スワイプ
 
