@@ -2,9 +2,27 @@
 
 Android 10 以降向けの日本語キーボードです。アプリ ID は `jp.nagi.keyboard` です。
 
-**[凪キーボード 1.4.3 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.3/Nagi-1.4.3.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
+**[凪キーボード 1.4.4 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.4/Nagi-1.4.4.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
 
-## 従来版をお使いの方へ
+**1.4.3 からは削除せず更新できます。** 「アプリの更新」→「更新を確認」を押し、ダウンロードして Android の「更新」を選んでください。
+
+## テキストファイルで単語登録
+
+1. 「単語登録」→「テキストファイルから登録」を開きます。
+2. 「ファイルを選ぶ」で用意したテキストを開きます。「見本を保存」から書き方の例を保存することもできます。
+3. 追加件数・重複・不備を確認して「○ 件を登録」を押します。すでに登録してある単語は残り、同じ読みでも表記が違えば追加されます。
+
+UTF-8 のテキストファイルに、読みと表記をタブかカンマで区切って1行ずつ書きます。1行目の見出しは省略できます。
+
+```text
+よみ	表記
+なぎ	凪
+おつ	お疲れさまです。
+```
+
+読みは32文字、表記は100文字までです。1回に最大10,000件、ファイルは2 MBまでです。辞書の内容は端末内で処理します。
+
+## 1.4.0 など旧署名の版をお使いの方へ
 
 **1.4.3 でアプリの署名鍵を変更しました。** 1.4.0 など旧署名の「凪キーボード」からは上書きできません。初回だけ入れ直しが必要です。**旧版を削除すると設定・登録単語・固定した候補・学習履歴が消えます。** データを残したい場合は旧版を削除しないでください。
 
