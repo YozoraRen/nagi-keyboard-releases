@@ -2,9 +2,22 @@
 
 Android 10 以降向けの日本語キーボードです。アプリ ID は `jp.nagi.keyboard` です。
 
-**[凪キーボード 1.4.6 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.6/Nagi-1.4.6.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
+**[凪キーボード 1.4.7 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.7/Nagi-1.4.7.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
 
 **1.4.3 以降をお使いの方は、アプリを削除せず更新できます。** 「アプリの更新」→「更新を確認」を押し、ダウンロードして Android の「更新」を選んでください。
+
+## 英字キーと数字キーの予測候補
+
+普通の文章欄で入力すると、キーの上に予測候補が出ます。使いたい候補をタップしてください。
+
+| 打ち方 | 入力 | 候補の例 |
+| --- | --- | --- |
+| 「あA」で英字に切り替える | `hel` | `hello`、`help` |
+| 英字キーボード | `than` | `thank`、`thanks`、`thank you` |
+| 「123」で数字に切り替える、または英字キーを上にスワイプ | `1` | 1分、1時、① |
+| 数字キーボード、または英字キーの上スワイプ | `1100` | `11:00`、11時00分 |
+
+「予測変換と学習」で「英字の予測候補」と「日付・時刻の候補」を切り替えられます。時刻専用欄では時刻の候補が出ます。数値専用欄、メールアドレス・URL欄、パスワード欄では入力した文字をそのまま使えます。
 
 ## 言葉に合う顔文字
 
