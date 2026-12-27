@@ -2,9 +2,13 @@
 
 Android 10 以降向けの日本語キーボードです。アプリ ID は `jp.nagi.keyboard` です。
 
-**[凪キーボード 1.4.9 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.9/Nagi-1.4.9.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
+**[凪キーボード 1.4.10 をダウンロード（APK、58.9 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.10/Nagi-1.4.10.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
 
 **1.4.3 以降をお使いの方は、アプリを削除せず更新できます。** 「アプリの更新」→「更新を確認」を押し、ダウンロードして Android の「更新」を選んでください。
+
+## 「から」と「ー」の記号変換
+
+かなで「から」と打つと `～`（全角チルダ、U+FF5E）を選べます。長音の「ー」だけを打つと `〜`（波ダッシュ、U+301C）が候補に出ます。使いたい記号をタップしてください。
 
 ## 英字キーと数字キーの予測候補
 
