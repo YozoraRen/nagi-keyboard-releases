@@ -1,0 +1,64 @@
+name: Publish Nagi Keyboard
+on:
+  push:
+    branches: ['incoming/nagi-*']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nagi-publication
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: >-
+      github.repository == 'YozoraRen/nagi-keyboard-releases' &&
+      github.repository_id == '1512297418' && !github.event.repository.private &&
+      github.event.created && !github.event.deleted
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: false
+      - name: Extract only two new files from a child of main
+        shell: bash
+        run: |
+          [[ "$GITHUB_REF_NAME" =~ ^incoming/nagi-[a-f0-9]{32}$ ]]
+          git fetch --quiet --no-tags --depth=2 origin "$GITHUB_SHA"
+          [[ "$(git show -s --format=%P "$GITHUB_SHA")" == "$(git rev-parse HEAD)" ]]
+          git diff --name-status --no-renames HEAD "$GITHUB_SHA" > "$RUNNER_TEMP/changes"
+          mapfile -t changes < "$RUNNER_TEMP/changes"
+          [[ ${#changes[@]} == 2 ]]
+          [[ "${changes[0]}" =~ ^A$'\t'incoming/Nagi-[0-9]+\.[0-9]+\.[0-9]+\.apk$ ]]
+          [[ "${changes[1]}" == $'A\tincoming/latest.json' ]]
+          mkdir "$RUNNER_TEMP/incoming"
+          for change in "${changes[@]}"; do
+            file="${change#*$'\t'}"
+            [[ "$(git ls-tree "$GITHUB_SHA" -- "$file")" == "100644 blob "* ]]
+            git cat-file blob "$GITHUB_SHA:$file" > "$RUNNER_TEMP/$file"
+          done
+      - name: Test the publisher and download link updater
+        run: |
+          python3 -IB .github/test_publish.py
+          python3 -IB .github/test_update_guide.py
+      - name: Verify signature, publish new versions and check public downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          export JAVA_HOME="$JAVA_HOME_21_X64"
+          python3 -IB .github/publish.py "$RUNNER_TEMP/incoming"
+      - name: Verify and refresh the download link
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -IB .github/update_guide.py "$RUNNER_TEMP/incoming/latest.json"
+      - name: Remove the verified delivery branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          [[ "$GITHUB_REF_NAME" =~ ^incoming/nagi-[a-f0-9]{32}$ ]]
+          [[ "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/$GITHUB_REF_NAME" --jq '.object.sha')" == "$GITHUB_SHA" ]]
+          gh api --method DELETE "repos/$GITHUB_REPOSITORY/git/refs/heads/$GITHUB_REF_NAME"
