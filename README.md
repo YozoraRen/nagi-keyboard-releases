@@ -2,7 +2,7 @@
 
 Android 10 以降向けの日本語キーボードです。アプリ ID は `jp.nagi.keyboard` です。
 
-**[凪キーボード 1.4.18 をダウンロード（APK、66.8 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.18/Nagi-1.4.18.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
+**[凪キーボード 1.4.19 をダウンロード（APK、66.8 MB）](https://github.com/YozoraRen/nagi-keyboard-releases/releases/download/v1.4.19/Nagi-1.4.19.apk)**　[GitHub Releases の最新版](https://github.com/YozoraRen/nagi-keyboard-releases/releases/latest)
 
 **1.4.3 以降をお使いの方は、アプリを削除せず更新できます。** 「アプリの更新」→「更新を確認」を押し、ダウンロードして Android の「更新」を選んでください。
 
